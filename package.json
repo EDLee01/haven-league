@@ -1,0 +1,29 @@
+{
+  "name": "haven-league",
+  "version": "0.1.0",
+  "description": "Haven League — MCP Monopoly arena for Magi player agents + AI commentator",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "haven-league": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/cli.ts",
+    "mcp": "tsx src/mcp/server.ts",
+    "new-match": "tsx src/cli.ts new-match",
+    "spectate": "tsx src/cli.ts spectate",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}

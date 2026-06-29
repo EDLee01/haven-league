@@ -1,0 +1,17 @@
+# Paste into ~/.magi-next/config.yaml (adjust path to your clone)
+
+mcp:
+  servers:
+    haven-league:
+      command: npx
+      args:
+        - tsx
+        - /Users/edward/projects/haven-league/src/mcp/server.ts
+      env:
+        HAVEN_MATCH_ID: "replace-with-match-id"
+        HAVEN_PLAYER_ID: "lin"
+
+# Commentator agent — separate Magi session, read-only tools only:
+#   HAVEN_PLAYER_ID unset; use commentator_feed + spectator_snapshot
+
+# Per-player seats: lin | kai | ren | zhi
